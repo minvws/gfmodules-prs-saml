@@ -3,7 +3,7 @@ from dataclasses import dataclass
 
 from pydantic import BaseModel
 
-from app.config import Config
+from app.container import get_saml_service
 
 
 class FeatureInfo(BaseModel):
@@ -15,23 +15,23 @@ class FeatureInfo(BaseModel):
 @dataclass(frozen=True)
 class Feature:
     info: FeatureInfo
-    enabled: Callable[[Config], bool]
+    enabled: Callable[[], bool]
 
 
 FEATURES: list[Feature] = [
     Feature(
         info=FeatureInfo(
             id="saml_decrypt",
-            title="SAML decrypt (mock)",
+            title="SAML verification and decryption",
             description=(
-                "Process a DigiD SAML response for the PRS; currently a mock that "
-                "echoes the request"
+                "Verify a TVS SAML ArtifactResponse and decrypt its personal ID "
+                "for the PRS"
             ),
         ),
-        enabled=lambda _: True,
+        enabled=lambda: get_saml_service() is not None,
     ),
 ]
 
 
-def enabled_features(config: Config) -> list[FeatureInfo]:
-    return [feature.info for feature in FEATURES if feature.enabled(config)]
+def enabled_features() -> list[FeatureInfo]:
+    return [feature.info for feature in FEATURES if feature.enabled()]

@@ -5,7 +5,6 @@ from pathlib import Path
 from fastapi import APIRouter, Response
 from fastapi.responses import JSONResponse, PlainTextResponse
 
-from app.config import get_config
 from app.features import enabled_features
 
 logger = logging.getLogger(__name__)
@@ -58,7 +57,5 @@ def version_json() -> Response:
         logger.info("version info could not be loaded: %s", e)
         return Response(status_code=404)
 
-    content["features"] = [
-        feature.model_dump() for feature in enabled_features(get_config())
-    ]
+    content["features"] = [feature.model_dump() for feature in enabled_features()]
     return JSONResponse(content)
