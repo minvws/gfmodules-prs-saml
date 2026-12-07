@@ -31,7 +31,7 @@ make lint type-check test
 >
 > This codebase is **not** intended or designed for deployment or operation by
 > third parties. **No** assurance is provided that this codebase is suitable for
-> production use by any party other than the Authors themselves. Any
+> production use by any party other than the authors themselves. Any
 > deployment, operation, or use of this codebase by third parties is undertaken
 > at that party's own risk.
 >
