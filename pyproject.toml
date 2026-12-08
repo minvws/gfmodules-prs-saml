@@ -12,7 +12,7 @@ packages = [
 
 [tool.poetry.dependencies]
 python = "^3.14"
-uvicorn = ">=0.40,<0.55"
+uvicorn = ">=0.40,<0.56"
 fastapi = ">=0.136.3,<0.166.0"
 pydantic = "^2.12.5"
 gfmodules-python-logging-library = { git = "https://github.com/minvws/gfmodules-python-logging-library", tag = "v0.8.0", extras = ["fastapi"] }
