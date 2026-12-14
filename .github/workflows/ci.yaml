@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Run build action
-        uses: minvws/action-python-poetry-install@2a1cbf8c2270c5fec60acdbfebae3c072c27f1cb # v1.0.2
+        uses: minvws/action-python-poetry-install@6dfdb303d03df0837d1f7b41f43e0fa3c9909439 # v1.0.3
         with:
           python_version: "3.14"
 
@@ -37,7 +37,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Run build action
-        uses: minvws/action-python-poetry-install@2a1cbf8c2270c5fec60acdbfebae3c072c27f1cb # v1.0.2
+        uses: minvws/action-python-poetry-install@6dfdb303d03df0837d1f7b41f43e0fa3c9909439 # v1.0.3
         with:
           python_version: "3.14"
 
@@ -57,7 +57,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Run build action
-        uses: minvws/action-python-poetry-install@2a1cbf8c2270c5fec60acdbfebae3c072c27f1cb # v1.0.2
+        uses: minvws/action-python-poetry-install@6dfdb303d03df0837d1f7b41f43e0fa3c9909439 # v1.0.3
         with:
           python_version: "3.14"
 
@@ -74,7 +74,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Run build action
-        uses: minvws/action-python-poetry-install@2a1cbf8c2270c5fec60acdbfebae3c072c27f1cb # v1.0.2
+        uses: minvws/action-python-poetry-install@6dfdb303d03df0837d1f7b41f43e0fa3c9909439 # v1.0.3
         with:
           python_version: "3.14"
 
@@ -91,7 +91,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Run build action
-        uses: minvws/action-python-poetry-install@2a1cbf8c2270c5fec60acdbfebae3c072c27f1cb # v1.0.2
+        uses: minvws/action-python-poetry-install@6dfdb303d03df0837d1f7b41f43e0fa3c9909439 # v1.0.3
         with:
           python_version: "3.14"
 
@@ -110,7 +110,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Run build action
-        uses: minvws/action-python-poetry-install@2a1cbf8c2270c5fec60acdbfebae3c072c27f1cb # v1.0.2
+        uses: minvws/action-python-poetry-install@6dfdb303d03df0837d1f7b41f43e0fa3c9909439 # v1.0.3
         with:
           python_version: "3.14"
 
@@ -137,7 +137,7 @@ jobs:
         with:
           name: coverage
       - name: Run SonarQube scan
-        uses: minvws/action-sonarqube@28bd902ee133b7c212e5f3e82eb58886fe447719 # v1.1.7
+        uses: minvws/action-sonarqube@578c1c5695969f45c185293a92905aa1af93f74e # v1.1.8
         with:
           sonar-token: ${{ secrets.SONAR_TOKEN }}
 
